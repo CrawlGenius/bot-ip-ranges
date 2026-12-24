@@ -1,0 +1,3 @@
+# MistralAI-User (Mistral), 4 ranges. Source: https://mistral.ai/mistralai-user-ips.json. Registry: https://bots.crawlgenius.com/bot/mistralai-user
+# import inside a site block, then use the matcher @mistralai_user
+@mistralai_user remote_ip 20.240.160.1/32 20.240.160.161/32 20.240.194.83/32 51.12.243.114/32

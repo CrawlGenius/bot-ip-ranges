@@ -1,0 +1,19 @@
+{
+  "slug": "mistralai-user",
+  "name": "MistralAI-User",
+  "operator": "Mistral",
+  "purpose": "Fetches triggered by a user",
+  "types": [
+    "ai-assistant"
+  ],
+  "userAgents": [],
+  "source": "https://mistral.ai/mistralai-user-ips.json",
+  "sourceUpdatedAt": "2025-02-19T12:00:00.000000",
+  "ranges": 4,
+  "cidrs": [
+    "20.240.160.1/32",
+    "20.240.160.161/32",
+    "20.240.194.83/32",
+    "51.12.243.114/32"
+  ]
+}

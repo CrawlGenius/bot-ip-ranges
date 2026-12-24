@@ -1,0 +1,5 @@
+create mistralai_user_v4 hash:net family inet -exist
+add mistralai_user_v4 20.240.160.1/32 -exist
+add mistralai_user_v4 20.240.160.161/32 -exist
+add mistralai_user_v4 20.240.194.83/32 -exist
+add mistralai_user_v4 51.12.243.114/32 -exist

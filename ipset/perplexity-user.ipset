@@ -1,0 +1,11 @@
+create perplexity_user_v4 hash:net family inet -exist
+add perplexity_user_v4 18.97.43.80/32 -exist
+add perplexity_user_v4 18.97.43.81/32 -exist
+add perplexity_user_v4 18.97.43.82/32 -exist
+add perplexity_user_v4 18.97.43.83/32 -exist
+add perplexity_user_v4 18.97.43.84/32 -exist
+add perplexity_user_v4 18.97.43.85/32 -exist
+add perplexity_user_v4 18.97.43.86/32 -exist
+add perplexity_user_v4 18.97.43.87/32 -exist
+add perplexity_user_v4 34.193.163.52/32 -exist
+add perplexity_user_v4 44.208.221.197/32 -exist

@@ -1,0 +1,3 @@
+# Perplexity-User (Perplexity), 10 ranges. Source: https://www.perplexity.com/perplexity-user.json. Registry: https://bots.crawlgenius.com/bot/perplexity-user
+# import inside a site block, then use the matcher @perplexity_user
+@perplexity_user remote_ip 18.97.43.80/32 18.97.43.81/32 18.97.43.82/32 18.97.43.83/32 18.97.43.84/32 18.97.43.85/32 18.97.43.86/32 18.97.43.87/32 34.193.163.52/32 44.208.221.197/32

@@ -1,0 +1,307 @@
+{
+  "registry": "https://bots.crawlgenius.com",
+  "crawlers": [
+    {
+      "slug": "amazonbot",
+      "name": "Amazonbot",
+      "operator": "Amazon",
+      "purpose": "Crawls for Amazon (Alexa, Nova and others)",
+      "types": [
+        "ai-training"
+      ],
+      "userAgents": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/600.2.5 (KHTML, like Gecko) Version/8.0.2 Safari/600.2.5 (Amazonbot/0.1)"
+      ],
+      "source": "https://developer.amazon.com/amazonbot/ip-addresses/",
+      "sourceUpdatedAt": "2026-09-08T05:24:10.610952+00:00",
+      "ranges": 1292
+    },
+    {
+      "slug": "amzn-searchbot",
+      "name": "Amzn-SearchBot",
+      "operator": "Amazon",
+      "purpose": "Amazon search",
+      "types": [
+        "seo"
+      ],
+      "userAgents": [
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amzn-SearchBot/0.1) Chrome/119.0.6045.214 Safari/537.36"
+      ],
+      "source": "https://developer.amazon.com/amazonbot/searchbot-ip-addresses/",
+      "sourceUpdatedAt": "2026-09-08T05:24:10.610952+00:00",
+      "ranges": 816
+    },
+    {
+      "slug": "applebot",
+      "name": "Applebot",
+      "operator": "Apple",
+      "purpose": "Crawls for Apple, Siri and Apple Intelligence",
+      "types": [
+        "seo"
+      ],
+      "userAgents": [
+        "(Applebot/0.1; +http://www.apple.com/go/applebot)"
+      ],
+      "source": "https://search.developer.apple.com/applebot.json",
+      "sourceUpdatedAt": "2026-09-15T10:00:00.000000",
+      "ranges": 24
+    },
+    {
+      "slug": "bingbot",
+      "name": "bingbot",
+      "operator": "Microsoft",
+      "purpose": "Crawls for Bing and Copilot",
+      "types": [
+        "seo"
+      ],
+      "userAgents": [
+        "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+        "Mozilla/5.3 (compatible; bingbot/2.1; +http://www.bing.com/bot.html)"
+      ],
+      "source": "https://www.bing.com/toolbox/bingbot.json",
+      "sourceUpdatedAt": "2024-01-03T10:00:00.121331",
+      "ranges": 29
+    },
+    {
+      "slug": "chatgpt-user",
+      "name": "ChatGPT-User",
+      "operator": "OpenAI",
+      "purpose": "Fetches triggered by a user",
+      "types": [
+        "ai-assistant"
+      ],
+      "userAgents": [
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot"
+      ],
+      "source": "https://openai.com/chatgpt-user.json",
+      "sourceUpdatedAt": "2026-12-11T00:04:35.257489",
+      "ranges": 364
+    },
+    {
+      "slug": "claude-agent",
+      "name": "Claude-Agent",
+      "operator": "Anthropic",
+      "purpose": "Browser hosted by Anthropic that carries out a task for a user",
+      "types": [
+        "ai-agent"
+      ],
+      "userAgents": [
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-Agent/1.0) Chrome/156.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-Agent/1.0) Chrome/157.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-Agent/1.0) Chrome/158.0.0.0 Safari/537.36"
+      ],
+      "source": "https://claude.com/.well-known/sail",
+      "sourceUpdatedAt": "2026-12-23T01:01:51Z",
+      "ranges": 68
+    },
+    {
+      "slug": "claude-searchbot",
+      "name": "Claude-SearchBot",
+      "operator": "Anthropic",
+      "purpose": "Search inside Claude",
+      "types": [
+        "ai-search"
+      ],
+      "userAgents": [
+        "Claude-SearchBot"
+      ],
+      "source": "https://claude.com/.well-known/sail",
+      "sourceUpdatedAt": "2026-12-23T01:01:51Z",
+      "ranges": 14
+    },
+    {
+      "slug": "claude-user",
+      "name": "Claude-User",
+      "operator": "Anthropic",
+      "purpose": "Fetches triggered by a user",
+      "types": [
+        "ai-assistant"
+      ],
+      "userAgents": [
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-User/1.0; +Claude-User@anthropic.com)",
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-User/1.0; +claude-user@anthropic.com)"
+      ],
+      "source": "https://claude.com/.well-known/sail",
+      "sourceUpdatedAt": "2026-12-23T01:01:51Z",
+      "ranges": 15
+    },
+    {
+      "slug": "claudebot",
+      "name": "ClaudeBot",
+      "operator": "Anthropic",
+      "purpose": "Crawls for model training",
+      "types": [
+        "ai-training"
+      ],
+      "userAgents": [
+        "ClaudeBot/1.0 (+https://anthropic.com/claudebot)"
+      ],
+      "source": "https://claude.com/.well-known/sail",
+      "sourceUpdatedAt": "2026-12-23T01:01:51Z",
+      "ranges": 14
+    },
+    {
+      "slug": "googlebot",
+      "name": "Googlebot",
+      "operator": "Google",
+      "purpose": "Crawls for Google Search. The same addresses serve Google's other common crawlers (GoogleOther, Google-InspectionTool, Storebot-Google)",
+      "types": [
+        "seo"
+      ],
+      "userAgents": [
+        "GoogleOther",
+        "Googlebot-Image/1.0",
+        "Googlebot-Video/1.0",
+        "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.5672.92 Mobile Safari/537.36 (compatible; Google-InspectionTool/1.0;)",
+        "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[CHROME_VERSION] Mobile Safari/537.36 (compatible; Google-CloudVertexBot; +https://cloud.google.com/enterprise-search)",
+        "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Google-CloudVertexBot; +https://cloud.google.com/enterprise-search) Chrome/[CHROME_VERSION] Safari/537.36",
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Googlebot/2.1; +http://www.google.com/bot.html) Safari/537.36"
+      ],
+      "source": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+      "sourceUpdatedAt": "2026-12-22T15:55:40.000000",
+      "ranges": 317
+    },
+    {
+      "slug": "gptbot",
+      "name": "GPTBot",
+      "operator": "OpenAI",
+      "purpose": "Crawls for model training",
+      "types": [
+        "ai-training"
+      ],
+      "userAgents": [
+        "GPTBot"
+      ],
+      "source": "https://openai.com/gptbot.json",
+      "sourceUpdatedAt": "2026-09-22T02:00:07.000000",
+      "ranges": 18
+    },
+    {
+      "slug": "mistralai-index",
+      "name": "MistralAI-Index",
+      "operator": "Mistral",
+      "purpose": "Search inside Vibe, Mistral's assistant",
+      "types": [
+        "ai-search"
+      ],
+      "userAgents": [],
+      "source": "https://mistral.ai/mistralai-index-ips.json",
+      "sourceUpdatedAt": "2026-04-19T12:00:00.000000",
+      "ranges": 2
+    },
+    {
+      "slug": "mistralai-user",
+      "name": "MistralAI-User",
+      "operator": "Mistral",
+      "purpose": "Fetches triggered by a user",
+      "types": [
+        "ai-assistant"
+      ],
+      "userAgents": [],
+      "source": "https://mistral.ai/mistralai-user-ips.json",
+      "sourceUpdatedAt": "2025-02-19T12:00:00.000000",
+      "ranges": 4
+    },
+    {
+      "slug": "oai-searchbot",
+      "name": "OAI-SearchBot",
+      "operator": "OpenAI",
+      "purpose": "Search inside ChatGPT",
+      "types": [
+        "ai-search"
+      ],
+      "userAgents": [],
+      "source": "https://openai.com/searchbot.json",
+      "sourceUpdatedAt": "2026-01-02T11:00:00.000000",
+      "ranges": 39
+    },
+    {
+      "slug": "perplexity-user",
+      "name": "Perplexity-User",
+      "operator": "Perplexity",
+      "purpose": "Visits triggered by a user",
+      "types": [
+        "ai-assistant"
+      ],
+      "userAgents": [],
+      "source": "https://www.perplexity.com/perplexity-user.json",
+      "sourceUpdatedAt": "2026-10-28T16:48:51.000000",
+      "ranges": 10
+    },
+    {
+      "slug": "perplexitybot",
+      "name": "PerplexityBot",
+      "operator": "Perplexity",
+      "purpose": "Indexing for Perplexity answers",
+      "types": [
+        "ai-search"
+      ],
+      "userAgents": [],
+      "source": "https://www.perplexity.com/perplexitybot.json",
+      "sourceUpdatedAt": "2026-11-18T16:30:18.000000",
+      "ranges": 21
+    },
+    {
+      "slug": "special-crawlers-adsbot",
+      "name": "Special crawlers (AdsBot...)",
+      "operator": "Google",
+      "purpose": "Crawlers with specific jobs",
+      "types": [
+        "ads"
+      ],
+      "userAgents": [
+        "APIs-Google (+https://developers.google.com/webmasters/APIs-Google.html)",
+        "AdsBot-Google (+http://www.google.com/adsbot.html)",
+        "Mediapartners-Google",
+        "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.96 Mobile Safari/537.36 (compatible; Google-Safety; +http://www.google.com/bot.html)",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.113 Safari/537.36 (compatible; Google-Safety; +http://www.google.com/bot.html)"
+      ],
+      "source": "https://developers.google.com/static/crawling/ipranges/special-crawlers.json",
+      "sourceUpdatedAt": "2026-12-22T15:55:40.000000",
+      "ranges": 272
+    },
+    {
+      "slug": "user-triggered-agents",
+      "name": "User-triggered agents",
+      "operator": "Google",
+      "purpose": "Agents acting on behalf of a user",
+      "types": [
+        "ai-agent"
+      ],
+      "userAgents": [
+        "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/W.X.Y.Z Mobile Safari/537.36 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)",
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent) Chrome/W.X.Y.Z Safari/537.36"
+      ],
+      "source": "https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json",
+      "sourceUpdatedAt": "2026-12-22T15:55:40.000000",
+      "ranges": 20
+    },
+    {
+      "slug": "user-triggered-fetchers",
+      "name": "User-triggered fetchers",
+      "operator": "Google",
+      "purpose": "Fetches triggered by a user",
+      "types": [
+        "user-triggered"
+      ],
+      "userAgents": [],
+      "source": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json",
+      "sourceUpdatedAt": "2026-12-22T15:55:40.000000",
+      "ranges": 1096
+    },
+    {
+      "slug": "user-triggered-fetchers-google",
+      "name": "User-triggered fetchers (Google)",
+      "operator": "Google",
+      "purpose": "Same, originating from google.com",
+      "types": [
+        "user-triggered"
+      ],
+      "userAgents": [],
+      "source": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json",
+      "sourceUpdatedAt": "2026-12-22T15:55:40.000000",
+      "ranges": 504
+    }
+  ]
+}
