@@ -14,7 +14,7 @@
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.113 Safari/537.36 (compatible; Google-Safety; +http://www.google.com/bot.html)"
   ],
   "source": "https://developers.google.com/static/crawling/ipranges/special-crawlers.json",
-  "sourceUpdatedAt": "2026-12-24T15:55:53.000000",
+  "sourceUpdatedAt": "2026-12-25T15:55:45.000000",
   "ranges": 272,
   "cidrs": [
     "66.249.87.0/27",

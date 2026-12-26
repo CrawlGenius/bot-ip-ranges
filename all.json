@@ -159,7 +159,7 @@
         "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Googlebot/2.1; +http://www.google.com/bot.html) Safari/537.36"
       ],
       "source": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
-      "sourceUpdatedAt": "2026-12-24T15:55:53.000000",
+      "sourceUpdatedAt": "2026-12-25T15:55:45.000000",
       "ranges": 317
     },
     {
@@ -258,7 +258,7 @@
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.113 Safari/537.36 (compatible; Google-Safety; +http://www.google.com/bot.html)"
       ],
       "source": "https://developers.google.com/static/crawling/ipranges/special-crawlers.json",
-      "sourceUpdatedAt": "2026-12-24T15:55:53.000000",
+      "sourceUpdatedAt": "2026-12-25T15:55:45.000000",
       "ranges": 272
     },
     {
@@ -274,7 +274,7 @@
         "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent) Chrome/W.X.Y.Z Safari/537.36"
       ],
       "source": "https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json",
-      "sourceUpdatedAt": "2026-12-24T15:55:53.000000",
+      "sourceUpdatedAt": "2026-12-25T15:55:45.000000",
       "ranges": 20
     },
     {
@@ -287,7 +287,7 @@
       ],
       "userAgents": [],
       "source": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json",
-      "sourceUpdatedAt": "2026-12-24T15:55:53.000000",
+      "sourceUpdatedAt": "2026-12-25T15:55:45.000000",
       "ranges": 1096
     },
     {
@@ -300,7 +300,7 @@
       ],
       "userAgents": [],
       "source": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json",
-      "sourceUpdatedAt": "2026-12-24T15:55:53.000000",
+      "sourceUpdatedAt": "2026-12-25T15:55:45.000000",
       "ranges": 504
     }
   ]
