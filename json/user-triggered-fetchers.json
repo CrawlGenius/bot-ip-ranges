@@ -8,7 +8,7 @@
   ],
   "userAgents": [],
   "source": "https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json",
-  "sourceUpdatedAt": "2026-12-31T15:55:32.000000",
+  "sourceUpdatedAt": "2027-01-01T15:55:52.000000",
   "ranges": 1096,
   "cidrs": [
     "34.64.6.0/27",
